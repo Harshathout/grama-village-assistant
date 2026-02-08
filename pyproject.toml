@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gramagpt"
+version = "1.0.0"
+description = "Village Development AI Assistant with Streamlit + Gemini API"
+authors = [
+  { name = "Veera N.", email = "your.email@example.com" }
+]
+license = { file = "LICENSE.md" }
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "streamlit",
+  "requests",
+  "PyPDF2",
+  "speechrecognition",
+  "fpdf",
+  "pillow"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
